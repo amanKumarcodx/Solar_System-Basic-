@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Todo List</h1>
+        
+        <form class="input-form">
+            <input type="text" id="task" placeholder="Add a new task..." required>
+            <button type="submit">Add Task</button>
+        </form>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <div class="stats">
+            <span>Total: <span id="totalCount">0</span></span>
+            <span>Completed: <span id="completedCount">0</span></span>
+        </div>
+
+        <div id="allTask" class="task-list"></div>
+
+        <button id="clearCompleted" class="clear-btn" style="display:none;">Clear Completed Tasks</button>
+    </div>
+
+    <script src="./todo.js"></script>
+</body>
+</html>
